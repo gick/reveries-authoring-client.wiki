@@ -2,7 +2,13 @@
 
 ## Static elements (level 0)
 
+### Binary media files: media-uploader, media-content-viewer (images, video, sound)
+Assuming conceptors already have digital content (i.e. an image illustrating a botanical property), they will likely want to import that content. The *media-uploader* is a generic component providing a file uploader compatible with the form based uploader defined in [RFC 1867](http://www.faqs.org/rfcs/rfc1867.html). 
 
+Uploading events (onStart, onFinish, onProblem) are handled using callback functions. This allows media-uploader to trigger an update of the view when the upload is finished.
+
+The *media-viewer* element is a generic renderer that renders a resource according to its [**content-type**](https://en.wikipedia.org/wiki/Media_type). The browser native renderer is used to render video/ and audio/ contents.
+  
 ### Presentation of formatted information: static-content
 The static-content element allows conceptor to create static web page. The advantage of having a dedicated component is to maintain consistency in the look and feel of the various information feedback from serious games. 
 
