@@ -8,3 +8,10 @@ Practically, the metamodel was constructed after an initial experiment involving
 
 Reveries authoring client can therefore be seen as a generator of scenarios conform with this metamodel. Practically, it means that a scenario conform to the metamodel can be expressed in Reveries authoring client. This can be checked using the JSON representation of a *MLSG* [see backend implementation for details](https://github.com/gick/reveries-stable-servers/wiki/tech)
 
+## Technical choices
+
+TODO complete
+
+Web application
+(Custom element)[https://www.w3.org/TR/custom-elements/]-> Reusability of building blocks 
+Polymer Web application -> Currently SOA implementation 
