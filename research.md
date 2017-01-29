@@ -9,5 +9,10 @@
  * How to identify resources that will most likely fit user needs?
  * How to avoid ergonomic issue related to dynamic suggestion (suggestion changes without user explicit interaction)?
 
-## Conceptor profile/conception activity related questions
- 
+## Context aware application creation related questions
+* Contextual elements that are taken into account
+ * Location
+ * potentially duration of activity
+* Presentation of location based resources
+ * How to take context into account in resource ranging and presentation ?
+  * Semantic distances correlated with location distances ?
