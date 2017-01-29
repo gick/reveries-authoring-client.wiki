@@ -12,6 +12,6 @@ Reveries authoring client can therefore be seen as a generator of scenarios conf
 
 TODO complete
 
-Web application
-(Custom element)[https://www.w3.org/TR/custom-elements/]-> Reusability of building blocks 
-Polymer Web application -> Currently SOA implementation 
+1. Web application
+2. (Custom element)[https://www.w3.org/TR/custom-elements/]-> Reusability of building blocks 
+3. Polymer Web application -> Currently SOA implementation 
